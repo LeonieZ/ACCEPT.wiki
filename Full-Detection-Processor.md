@@ -12,4 +12,4 @@ After detecting all objects, the following measurements of the detected signal a
 * Perimeter2Area (circularity measurement, 1 for a perfect circle),
 * Relative overlay with the signal in the nucleus channel.
 
-To analyze the results and use gates, open the sample in the Sample Visualizer.
+To analyze the results and use gates, open the sample in the [Sample Visualizer](https://github.com/LeonieZ/ACCEPT/wiki/Sample-Visualizer).
