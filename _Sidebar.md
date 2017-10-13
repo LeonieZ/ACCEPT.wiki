@@ -6,6 +6,7 @@
 
 # Sample Processors
 [[Full Detection Processor]]
+
 [[Full Detection with Mask Processor]]
 
 # Main window
