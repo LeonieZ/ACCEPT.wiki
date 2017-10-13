@@ -6,7 +6,7 @@ On the top you can set the name of the set and with the plus and minus signs you
 
 ![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Design_of_Gates.png)
 
-For every bound you have to specify in which fluorescent channel you want to apply the gate then choose in the drop-down list which feature you want to gate. Afterwards specify if it is a lower bound (click ">") or a higher bound ("<=") and then enter the threshold. Once you designed your gate you can either directly apply it by clicking "Done!" or save your gate first (click "Save").
+For every bound you have to specify in which fluorescent channel you want to apply the gate, then choose in the drop-down list which feature you want to gate. Afterwards specify if it is a lower bound (click ">") or a higher bound ("<=") and then enter the threshold. Once you designed your gate you can either directly apply it by clicking "Done!" or save your gate first.
 
 **Saving of Gates:**
 If you plan to use a gate more often it is most convenient to save it and reload it once you want to apply the gate to a new set of samples. To do so, click "Save". There is a default place to save the gates (the toolbox will always start looking for gates at this place) but you can also browse to wherever you want to save the gate and select "Save".
