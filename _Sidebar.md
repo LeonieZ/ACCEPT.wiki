@@ -14,6 +14,7 @@
 [[Candidate Selection Processor]]
 
 # Main window
+[[Main User Interface and Functions]]
 
 
 # Sample window
