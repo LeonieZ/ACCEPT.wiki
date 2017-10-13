@@ -1,8 +1,10 @@
 # Installation
 [[Installation of ACCEPT]]
 
-# Data organization
+# Data Organization
 [[Required image format]]
+
+# Sample Processors
 
 # Main window
 
