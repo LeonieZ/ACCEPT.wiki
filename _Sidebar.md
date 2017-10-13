@@ -3,6 +3,7 @@
 
 # Data Organization
 [[Data folder structure]]
+
 [[Required Image Format]]
 
 # Main window
