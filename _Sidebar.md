@@ -4,6 +4,9 @@
 # Data Organization
 [[Required Image Format]]
 
+# Main window
+[[Main User Interface and Functions]]
+
 # Sample Processors
 [[Marker Characterization Processor]]
 
@@ -13,9 +16,8 @@
 
 [[Candidate Selection Processor]]
 
-# Main window
-[[Main User Interface and Functions]]
-
+# Gating
+[[Design of Linear Gates]]
 
 # Sample window
 [[Sample Visualizer]]
