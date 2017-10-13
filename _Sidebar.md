@@ -2,14 +2,14 @@
 [[Installation of ACCEPT]]
 
 # Data Organization
-[[Required image format]]
+[[Required Image Format]]
 
 # Sample Processors
+[[Full Detection Processor]]
 
 # Main window
 
 
 # Sample window
 [[Sample Visualizer]]
-
 
