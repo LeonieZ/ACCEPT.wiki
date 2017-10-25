@@ -10,7 +10,7 @@ At the moment these CTC can be either selected in CellSearch of by using a plugi
 [ICY image analysis software](http://icy.bioimageanalysis.org).
 
 ### STEP 1
-Copy your CellSearch archives into one folder as described in the [[data folder structure page|Data folder strucure]].
+Copy your CellSearch archives into one folder as described in the [[data folder structure page|Data folder structure]].
 
 ### STEP 2
 start ACCEPT, after starting the program should should show the following window:
