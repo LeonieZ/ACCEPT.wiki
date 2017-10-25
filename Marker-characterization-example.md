@@ -25,9 +25,9 @@ select the folder with your samples by pressing the button:
 
 ![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI_task_input.PNG)
 
-After selecting the folder where ACCEPT can store it results the window should list your samples:
+After selecting the folder where ACCEPT can store it results, the window should list your samples:
 
-![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI_empty.PNG)
+![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI.PNG)
 
 ### STEP 3
 Press the process button to analyze all samples. You will see a progress bar and
