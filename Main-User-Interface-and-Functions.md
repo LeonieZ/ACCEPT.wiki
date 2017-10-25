@@ -1,6 +1,6 @@
-The main user interface of the ACCEPT toolbox is visualized below. The main components are the chosen processing task, input and output folder, the sample list and the "Process" and "Visualize" buttons. For more information about choosing the right processor and specifying the folder see the page on [Loading and Processing of Samples](https://github.com/LeonieZ/ACCEPT/wiki/Loading-and-Processing-of-Samples). 
+The main user interface of the ACCEPT toolbox is visualized below. The main components are the chosen processing task, input and output folder, the sample list and the "Process" and "Visualize" buttons. For more information about choosing the right processor and specifying the folder see the page on [Loading and Processing of Samples](https://github.com/LeonieZ/ACCEPT/wiki/Loading-and-Processing-of-Samples).
 
-![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main%20UI.PNG)
+![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI.PNG)
 
 In the sample list all samples found in the specified input folder are listed and are marked in red if they are not processed before (with respect to this sample processor and this output folder) and green if a result of that sample is already saved in your output folder. Next to it there is a little checkbox for each sample that selects that sample for further processing and/or visualization. Apart from the two main buttons ("Process" and "Visualize") there are three more:
 
