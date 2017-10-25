@@ -11,7 +11,7 @@
 
 # Documentation
 ## Data Organization
-[[Data folder structure]]
+[[Data folder structure]]  
 [[Required Image Format]]
 ## Main window
 [[Main User Interface and Functions]]
