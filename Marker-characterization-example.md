@@ -38,7 +38,7 @@ the number of samples, the number of CTC present and ofcourse the speed of the P
 Individual samples can be investigated
 by selecting a sample with the tick box next to the cartridge number and pressing visualize:
 
-![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI_task_visualize.PNG)
+![](https://github.com/LeonieZ/ACCEPT/blob/gh-pages/misc/images_wiki/Main_UI_task_visualize.png)
 
 The selected sample will now be loaded. If you use a DVD, network drive or slow harddrive this can take a while
 The following window should be shown:
